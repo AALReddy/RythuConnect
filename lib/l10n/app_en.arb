@@ -1,0 +1,26 @@
+{
+  "appTitle": "Rythu Connect",
+  "homeGreeting": "Namaste! Empowering farmers with direct market access.",
+  "languageToggle": "Switch to Telugu",
+  "listings": "Listings",
+  "storage": "Storage",
+  "schemes": "Schemes",
+  "start": "Get Started",
+  "onboardingTitle": "Welcome",
+  "nameLabel": "Name",
+  "selectRoleLabel": "Select your role",
+  "roleFarmer": "Farmer",
+  "roleBuyer": "Buyer",
+  "continueCta": "Continue",
+  "fillAllFields": "Please fill all fields",
+  "createListingTitle": "Create Listing",
+  "cropTypeLabel": "Crop type",
+  "quantityKgLabel": "Quantity (kg)",
+  "expectedPricePerKgLabel": "Expected price (₹/kg)",
+  "saveListingCta": "Save Listing",
+  "listingCreated": "Listing created",
+  "storageLocatorTitle": "Storage Locator",
+  "storageComingSoon": "Nearby storage discovery is coming soon.",
+  "storageLocatorHint": "Enable location to discover cold storages and warehouses near you."
+}
+

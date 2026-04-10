@@ -1,0 +1,26 @@
+{
+  "appTitle": "రైతు కనెక్ట్",
+  "homeGreeting": "నమస్తే! రైతులకు ప్రత్యక్ష మార్కెట్ ప్రవేశం.",
+  "languageToggle": "ఇంగ్లీష్‌కు మారండి",
+  "listings": "లిస్టింగ్స్",
+  "storage": "స్టోరేజ్",
+  "schemes": "యోజనలు",
+  "start": "ప్రారంభించండి",
+  "onboardingTitle": "స్వాగతం",
+  "nameLabel": "పేరు",
+  "selectRoleLabel": "మీ పాత్రను ఎంచుకోండి",
+  "roleFarmer": "రైతు",
+  "roleBuyer": "ఖరీదుదారు",
+  "continueCta": "కొనసాగించండి",
+  "fillAllFields": "దయచేసి అన్ని వివరాలు నింపండి",
+  "createListingTitle": "లిస్టింగ్ సృష్టించండి",
+  "cropTypeLabel": "పంట పేరు",
+  "quantityKgLabel": "మొత్తం (కేజీ)",
+  "expectedPricePerKgLabel": "అంచనా ధర (₹/కేజీ)",
+  "saveListingCta": "లిస్టింగ్ సేవ్ చేయండి",
+  "listingCreated": "లిస్టింగ్ సృష్టించబడింది",
+  "storageLocatorTitle": "స్టోరేజ్ లోకేటర్",
+  "storageComingSoon": "దగ్గరలోని స్టోరేజ్ సమాచారం త్వరలో అందుబాటులోకి వస్తుంది.",
+  "storageLocatorHint": "మీ ప్రాంతంలో ఉన్న కోల్డ్ స్టోరేజ్ మరియు గిడ్డంగులను కనుగొనటానికి లోకేషన్‌ను ఎనేబుల్ చేయండి."
+}
+
